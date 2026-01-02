@@ -13,13 +13,16 @@ export default function Chatbot() {
     setReply("");
 
     try {
-      const res = await fetch("http://localhost:5000/chat", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({ message })
-      });
+      const res = await fetch(
+        "https://myportfolio-backend-l7o0.onrender.com/chat",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({ message })
+        }
+      );
 
       const data = await res.json();
       setReply(data.reply || "No response from chatbot.");
