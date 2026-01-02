@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ehtesham Ahmad | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT PANEL -->
+  <aside class="left">
+    <h1>Ehtesham Ahmad</h1>
+    <p class="tag">Full Stack Developer</p>
+
+    <button onclick="quickAsk('about')">👋 About Me</button>
+    <button onclick="quickAsk('skills')">🛠 Skills</button>
+    <button onclick="quickAsk('projects')">📂 Projects</button>
+    <button onclick="quickAsk('certifications')">🎓 Certifications</button>
+
+    <div class="links">
+      <div class="links">
+  <a href=https://github.com/Ehtesham012 target="_blank">GitHub</a>
+  <a href=https://www.linkedin.com/in/ehtesham-ahmad-b069b0255/ target="_blank">LinkedIn</a>
+</div>
+
+    </div>
+  </aside>
+
+  <!-- CHAT AREA -->
+  <main class="right">
+    <div id="chat">
+      <div class="bot">
+        👋 Hi, I’m Ehtesham’s interactive portfolio. Ask me anything!
+      </div>
+    </div>
+
+    <div class="input-box">
+      <input id="input" placeholder="Ask about me..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
